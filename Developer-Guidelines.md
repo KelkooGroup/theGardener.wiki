@@ -1,0 +1,2 @@
+1. **Eat your own dog food**: We are building an application to help BDD (Behavior Driven Development), so let's drive the development by Cucumber scenarios ! And when the application will be enough evolved, just use it for our own development.
+1. **Keep It Simple**: do not bother complicate the code or anticipate future features. With a good BDD cover, we will be able to refactor our code easily if needed.

@@ -12,7 +12,7 @@ Several use cases are poorly addressed :
 * Support the collaboration between Developers and Product Owner during the specification stage
 * Give an easy access to the generated documentation
 
-
+![](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/bdd_worflow_with_the_gardener.png?raw=true)
 
 
  

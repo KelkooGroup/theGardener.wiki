@@ -30,7 +30,7 @@ As the main purpose of the application is to do a workflow so that Product Owner
 
 ## the Plan
 
-* Main features
+* Main planned features
    * Show features in a pretty way
       * the features themselves
       * be able to decorate features so that the presentation is more userfriendly

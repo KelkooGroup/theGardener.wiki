@@ -1,6 +1,6 @@
 # the Gardener
 
-## the Teaser
+## The teaser
 
 With BDD (Behavior Driven Development) : 
 * the product owner and the developers really understand each other's
@@ -20,7 +20,7 @@ Let's create a web application to address them:
 ![](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/bdd_worflow_with_the_gardener.png?raw=true)
 
 
-## the Name
+## The name
   
 the Gardener : he's taking care of your features
 
@@ -28,7 +28,7 @@ Why ? The technology behind the BDD features is mainly driven by https://cucumbe
 
 As the main purpose of the application is to do a workflow so that Product Owner and Developers can write and iterate on a feature with several scenarios we can see that as little cucumbers that are growing....
 
-## the Plan
+## The plan
 
 * Main planned features
    * Show features in a pretty way

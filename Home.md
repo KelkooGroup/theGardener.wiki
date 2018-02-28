@@ -56,7 +56,19 @@ In which context, we can use theGardener to take cake of our projects features ?
    - Implement the feature this branch
    - Merge the feature branch into the stable branch 
 
+The implementation of theGardener apply the "Convention over configuration" principle, this means that there should be to much to configure in theGardener in order to exploit its features.
+
 ## The main use cases
+
+### Configure a hosted project in theGarderner to get features
+
+[[TODO : theGardener_sequence_diagram to get features ]]
+
+
+### Access to features
+
+[[TODO : theGardener_sequence_diagram to get features ]]
+
 
 ### Collaboration product owner and developers to write a feature
 

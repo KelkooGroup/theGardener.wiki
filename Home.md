@@ -96,5 +96,10 @@ It will work fine if those annotations are not defined for the scenarios but if 
 ![Use case diagram](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_sequence_diagram_nominal_case.png?raw=true)
 
 ## The architecture
+[Details of the use cases covered by this architecture](https://github.com/KelkooGroup/theGardener/issues/1)
 
 ![architecture](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_architecture.png?raw=true)
+
+------------------------------
+
+Enjoy !

@@ -62,4 +62,6 @@ In which context, we can use theGardener to take cake of our projects features ?
 
 ![Use case diagram](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_sequence_diagram_nominal_case.png?raw=true)
 
- 
+## The architecture
+
+![architecture](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_architecture.png?raw=true)

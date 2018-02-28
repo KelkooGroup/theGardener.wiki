@@ -58,6 +58,28 @@ In which context, we can use theGardener to take cake of our projects features ?
 
 The implementation of theGardener apply the "Convention over configuration" principle, this means that there should be to much to configure in theGardener in order to exploit its features.
 
+## The recommendations
+
+TheGardener exploit the annotations linked to the scenario. 
+Especially, some features of theGarderner assume that each scenario can have :+1: 
+
+1. A level of abstraction :
+   * @level_0_high_level: anybody can understand it
+   * @level_1_specification (by default): DEV, Product Owner, Tester of the team can understand and update it
+   * @level_2_technical_details: DEV of the team can understand and update it
+1. A case type :
+   * @nominal_case (by default)
+   * @limit_case
+   * @error_case
+1. A status :
+   * @draft
+   * @ready
+   * @ongoing
+   * @valid (by default)
+
+It will work fine if those annotations are no defined for the scenarios but if you want to exploit all theGardener features, it worth to define theme. 
+
+
 ## The main use cases
 
 ### Configure a hosted project in theGarderner to get features
@@ -68,7 +90,6 @@ The implementation of theGardener apply the "Convention over configuration" prin
 ### Access to features
 
 [[TODO : theGardener_sequence_diagram to get features ]]
-
 
 ### Collaboration product owner and developers to write a feature
 

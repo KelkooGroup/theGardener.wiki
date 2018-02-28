@@ -56,7 +56,7 @@ In which context, we can use theGardener to take cake of our projects features ?
    - Implement the feature this branch
    - Merge the feature branch into the stable branch 
 
-The implementation of theGardener apply the "Convention over configuration" principle, this means that there should be to much to configure in theGardener in order to exploit its features.
+The implementation of theGardener apply the "Convention over configuration" principle, this means that there shouldn't be too much to configure in theGardener in order to exploit its features.
 
 ## The recommendations
 

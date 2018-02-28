@@ -56,3 +56,10 @@ In which context, we can use theGardener to take cake of our projects features ?
    - Implement the feature this branch
    - Merge the feature branch into the stable branch 
 
+## The main use cases
+
+### Collaboration ProductOwner and Developer to write a Feature
+
+![Use case diagram](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_sequence_diagram_nominal_case.png?raw=true)
+
+ 

@@ -94,13 +94,13 @@ Acceptance criteria :
 We can define this user story with the following scenarios :
 
 ```
- @level_0_high_level @nominal_case @valid
+ @level_0_high_level @nominal_case @draft
   Scenario: providing book suggestions
     Given a user
     When we ask for suggestions
     Then the suggestions are popular and available books adapted to the age of the user
 
-  @level_1_specification @nominal_case @valid
+  @level_1_specification @nominal_case @draft
   Scenario: suggestions of popular and available books adpated to the age of the user
     Given the user "Tim"
     And he is "4" years old
@@ -122,21 +122,21 @@ We can define this user story with the following scenarios :
       | b31    | The tortoise and the hare | cat3       |
 
 
-  @level_1_specification @limit_case @valid
+  @level_1_specification @limit_case @draft
   Scenario: unknown user, no suggestion
     Given the user "Lise"
     And he is unknown
     When we ask for "3" suggestions
     Then there is no suggestions
 
-  @level_1_specification @error_case @valid
+  @level_1_specification @error_case @draft
   Scenario: one service on which the suggestion system depends on is down
     Given the user "Tim"
     And impossible to get information on the user
     When we ask for "3" suggestions
     Then the system is temporary not available
 
- @level_2_technical_details @nominal_case @valid
+ @level_2_technical_details @nominal_case @ongoing
   Scenario: suggestions of popular and available books adpated to the age of the user, he have never booked the suggestions
     Given the user from http://my.library.com/user/Tim
       | field  | value |
@@ -163,13 +163,13 @@ We can define this user story with the following scenarios :
       | b31    | The tortoise and the hare | cat3       |
 
 
-  @level_2_technical_details @limit_case @valid
+  @level_2_technical_details @limit_case @ready
   Scenario: unknown user, no suggestion
     Given the user from http://my.library.com/user/Lise return http status "404"
     When we call http://localhost:9998/suggestions?userId=Lise&maxResults=3
     Then the http code is "404"
 
-  @level_2_technical_details @error_case @valid
+  @level_2_technical_details @error_case @ready
   Scenario: one service on which the suggestion system is down
     Given the user from http://my.library.com/user/Lise return http status "500"
     When we call http://localhost:9998/suggestions?userId=Lise&maxResults=3

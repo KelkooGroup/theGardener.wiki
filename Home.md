@@ -77,7 +77,7 @@ Especially, some features of theGarderner assume that each scenario can have :
    * @ongoing
    * @valid (by default)
 
-It will work fine if those annotations are no defined for the scenarios but if you want to exploit all theGardener features, it worth to define theme. 
+It will work fine if those annotations are not defined for the scenarios but if you want to exploit all theGardener features, it worth to define theme. 
 
 
 ## The main use cases

@@ -61,7 +61,7 @@ The implementation of theGardener apply the "Convention over configuration" prin
 ## The recommendations
 
 TheGardener exploit the annotations linked to the scenario. 
-Especially, some features of theGarderner assume that each scenario can have :+1: 
+Especially, some features of theGarderner assume that each scenario can have : 
 
 1. A level of abstraction :
    * @level_0_high_level: anybody can understand it

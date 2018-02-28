@@ -42,3 +42,17 @@ As the main purpose of the application is to do a workflow so that Product Owner
       * be able to create and edit features
       * be able to assign feature for review 
       * dasboard with draft features to be reviewed
+
+## The prerequisites
+
+In which context, we can use theGardener to take cake of our projects features ? 
+
+1. Code source managed by Git.
+1. One branch is considered stable. By default : master.
+1. The same Git project cannot be reference twice from 2 different git hosts. 
+1. theGardener consider that the development workflow is [the feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) : 
+   - Create a feature branch
+   - Define the specification on the feature branch
+   - Implement the feature this branch
+   - Merge the feature branch into the stable branch 
+

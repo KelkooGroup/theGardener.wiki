@@ -80,6 +80,20 @@ Especially, some features of theGarderner assume that each scenario can have :
 It will work fine if those annotations are not defined for the scenarios but if you want to exploit all theGardener features, it worth to define theme. 
 
 ### Some examples : 
+
+Let's assume we are in a Library and we want to implement a new suggestion service : 
+
+As a user of the library,
+ I wish to book suggestions
+ to make discoveries
+
+Acceptance criteria :
+
+ - Book not read by the user
+ - Book available
+
+We can define the following scenario :
+
 ```
  @level_0_high_level @nominal_case @valid
   Scenario: providing book suggestions

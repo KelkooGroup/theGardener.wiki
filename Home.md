@@ -178,11 +178,6 @@ We can define this user story with the following scenarios :
 
 ```
 
-
-
-
-
-
 ## The main use cases
 
 ### Configure a hosted project in theGarderner to get features
@@ -204,5 +199,4 @@ We can define this user story with the following scenarios :
 ![architecture](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_architecture.png?raw=true)
 
 ------------------------------
-
-Enjoy !
+Note : The project is at the begging of the development.

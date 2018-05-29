@@ -1,4 +1,4 @@
-# the Gardener
+![the Gardener](https://raw.githubusercontent.com/KelkooGroup/theGardener/master/public/images/logo.png)
 
 ## The teaser
 

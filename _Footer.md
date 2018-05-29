@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/KelkooGroup/theGardener/master/public/images/favicon-96x96.png)

@@ -1,5 +1,9 @@
 ![the Gardener](https://raw.githubusercontent.com/KelkooGroup/theGardener/master/public/images/logo.png)
 
+## The roots
+
+[BDD_TheGardener_roots.pdf](https://github.com/KelkooGroup/theGardener/blob/master/doc/BDD_TheGardener_roots.pdf)
+
 ## The teaser
 
 With BDD (Behavior Driven Development) : 

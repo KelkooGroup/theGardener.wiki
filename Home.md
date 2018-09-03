@@ -182,25 +182,15 @@ We can define this user story with the following scenarios :
 
 ```
 
-## The main use cases
 
-### Configure a hosted project in theGarderner to get features
-
-[[TODO : theGardener_sequence_diagram to get features ]]
-
-
-### Access to features
-
-[[TODO : theGardener_sequence_diagram to get features ]]
-
-### Collaboration product owner and developers to write a feature
-
-![Use case diagram](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_sequence_diagram_nominal_case.png?raw=true)
 
 ## The architecture
 [Details of the use cases covered by this architecture](https://github.com/KelkooGroup/theGardener/issues/1)
 
 ![architecture](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_architecture.png?raw=true)
+
+## The database
+![database](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_entities.png?raw=true)
 
 ------------------------------
 Note : The project is at the begging of the development.

@@ -189,8 +189,8 @@ We can define this user story with the following scenarios :
 
 ![architecture](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_architecture.png?raw=true)
 
-## The database
-![database](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_entities.png?raw=true)
+## The entities
+![entities](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_entities.png?raw=true)
 
 ------------------------------
 Note : The project is at the begging of the development.

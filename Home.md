@@ -178,5 +178,7 @@ We can define this user story with the following scenarios :
 
 ------------------------------
 Note : The first milestone is still work in progress but we are not far from the end of the tunnel.
+
+
 Want to talk about it ? Join us on our [Discord channel](https://discordapp.com/channels/417704230531366923/417704230976225281) ( [Invitation](https://discord.gg/baQtHX) )
 

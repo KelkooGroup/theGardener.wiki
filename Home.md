@@ -2,11 +2,11 @@
 
 ## The teaser
 
-[BDD_TheGardener_in_a_nutshell.pdf](https://github.com/KelkooGroup/theGardener/blob/master/doc/BDD_TheGardener_in_a_nutshell.pdf)
+[See BDD_TheGardener_in_a_nutshell.pdf](https://github.com/KelkooGroup/theGardener/blob/master/doc/BDD_TheGardener_in_a_nutshell.pdf)
 
 ## The roots
 
-[BDD_TheGardener_roots.pdf](https://github.com/KelkooGroup/theGardener/blob/master/doc/BDD_TheGardener_roots.pdf)
+[See BDD_TheGardener_roots.pdf](https://github.com/KelkooGroup/theGardener/blob/master/doc/BDD_TheGardener_roots.pdf)
 
 ## The name
   
@@ -18,7 +18,7 @@ As the main purpose of the application is to do a workflow so that Product Owner
 
 ## The plan
 
-[the milestones](https://github.com/KelkooGroup/theGardener/milestones?direction=asc&sort=title&state=open)
+[See the milestones](https://github.com/KelkooGroup/theGardener/milestones?direction=asc&sort=title&state=open)
 
 ## The prerequisites
 

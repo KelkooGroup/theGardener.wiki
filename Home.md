@@ -4,6 +4,10 @@
 
 [See BDD_TheGardener_in_a_nutshell.pdf](https://github.com/KelkooGroup/theGardener/blob/master/doc/BDD_TheGardener_in_a_nutshell.pdf)
 
+## The features
+
+[See BDD_TheGardener_features.pdf](https://github.com/KelkooGroup/theGardener/blob/master/doc/BDD_TheGardener_features.pdf)
+
 ## The roots
 
 [See BDD_TheGardener_roots.pdf](https://github.com/KelkooGroup/theGardener/blob/master/doc/BDD_TheGardener_roots.pdf)

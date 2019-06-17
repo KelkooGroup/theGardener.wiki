@@ -2,3 +2,8 @@
 
 ## Requirements :
 
+| Command       |     Version     |
+| :------------ | :-------------: |
+| java          |     >= 8        |
+| sbt           |   > 1.3         |
+| npm           |                 |

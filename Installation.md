@@ -12,6 +12,23 @@
 
 ## Prepare 
 
+### Application.conf
+
+Add a local-config/application.local.conf :
+```
+include "application.conf"
+
+db.default.driver=com.mysql.cj.jdbc.Driver
+db.default.url="jdbc:mysql://localhost:3306/thegardener?autoReconnect=true&useSSL=false&characterEncoding=utf8&useUnicode=true&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=UTC"
+db.default.username=root
+db.default.password="5xdKVmt7guHMAcrd*"
+
+projects.root.directory = "~/theGardener_git_install_data/"
+projects.synchronize.interval = 86400
+projects.synchronize.initial.delay = 10
+```
+
+
 
 ## Start 
 

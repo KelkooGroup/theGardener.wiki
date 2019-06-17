@@ -12,13 +12,18 @@
 
 ## Prepare 
 
-### Dababase
+### Get sources
 
-Create a database on mysql called 'thegardener'.
+`git clone git@github.com:KelkooGroup/theGardener.git  theGardener`
+
+
+### Init dababase
+
+Create a database on mysql called _thegardener_.
 
 ### Data
 
-Create an empty directory to store project source '~/theGardener_git_install_data/'
+Create an empty directory to store project source _~/theGardener_git_install_data_
 
 ### Application.conf
 

@@ -12,6 +12,14 @@
 
 ## Prepare 
 
+### Dababase
+
+Create a database on mysql called 'thegardener'.
+
+### Data
+
+Create an empty directory to store project source '~/theGardener_git_install_data/'
+
 ### Application.conf
 
 Add a local-config/application.local.conf :

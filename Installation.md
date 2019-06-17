@@ -23,7 +23,7 @@ Create a database on mysql called _thegardener_.
 
 ### Data
 
-Create an empty directory to store project source _~/theGardener_git_install_data_
+Create an empty directory to store project source _~/theGardener_git_data_
 
 ### Application.conf
 
@@ -36,7 +36,7 @@ db.default.url="jdbc:mysql://localhost:3306/thegardener?autoReconnect=true&useSS
 db.default.username=root
 db.default.password="5xdKVmt7guHMAcrd*"
 
-projects.root.directory = "~/theGardener_git_install_data/"
+projects.root.directory = "~/theGardener_git_data/"
 projects.synchronize.interval = 86400
 projects.synchronize.initial.delay = 10
 ```

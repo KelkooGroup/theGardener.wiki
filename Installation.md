@@ -2,13 +2,14 @@
 
 ## Requirements 
 
-| Command       |     Version     |
-| :------------ | :-------------: |
-| git           |     >= 2.20.0        |
-| java          |     >= 1.8.0        |
-| sbt           |   > 1.3         |
-| npm           |      >= 6.5.0   |
-| mysql         |     ~ 8.0.?     |
+| Requirement       |     Version     |      Purpose     | 
+| :------------     | :-------------: | :------------ |
+| git               |     >= 2.20.0   | get the sources |
+| java              |     >= 1.8.0    | run sbt and scala as theGardener run over Play/Scala  |
+| sbt               |   > 1.3         | get Scala dependencies and run the Play server  |
+| npm               |      >= 6.5.0   | get Angular dependencies  |
+| ng                |      >= 7.3.8   | angular command line to serve the front end  |
+| mysql             |     ~ 8.0.?     | to store data |
 
 ## Prepare 
 

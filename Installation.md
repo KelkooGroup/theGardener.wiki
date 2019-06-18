@@ -107,8 +107,8 @@ you can add any project you want here.
 
 To access to those projects, you need to define a tree 
 ```
-mysql> INSERT INTO thegardener.hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.', 'root', 'root', 'Views', 'View');
-mysql> INSERT INTO thegardener.hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.01.', 'tools', 'Tools', 'Projects', 'Project');
+mysql> INSERT INTO hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.', 'root', 'root', 'Views', 'View');
+mysql> INSERT INTO hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.01.', 'tools', 'Tools', 'Projects', 'Project');
 ```
 The tree can be very large and deep, it depends on your needs. Every thing is based on the id, for instance you can have : 
 * .

@@ -9,7 +9,7 @@
 | sbt               |   > 1.3         | get Scala dependencies and run the Play server  |
 | npm               |      >= 6.5.0   | get Angular dependencies  |
 | ng                |      >= 7.3.8   | angular command line to serve the front end  |
-| mysql             |     ~ 8.0.?     | to store data |
+| mysql             |     ~ 8.0.?     | store and serve data |
 
 ## Prepare 
 

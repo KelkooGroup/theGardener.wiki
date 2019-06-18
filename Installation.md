@@ -99,7 +99,6 @@ Stop the backend by kill the _sbt_ process
 
 **DISCLAIMER**: this procedure help configure the application theGardener to be able test this project. This procedure will be replaced by proper UI : the goal of the milestone [M3 Administration](https://github.com/KelkooGroup/theGardener/milestone/2) is to provide an easy way to configure the application.
 
-
 The application store sources of projects hosted on git repository, we will use theGardener itself as an example :
 ```
 mysql> INSERT INTO project (id, name, repositoryUrl, stableBranch, featuresRootPath) VALUES ('theGardener', 'theGardener', 'https://github.com/KelkooGroup/theGardener.git', 'master', 'test/features');
@@ -108,7 +107,7 @@ you can add any project you want here.
 
 To access to those projects, you need to define a tree 
 ```
-mysql>  INSERT INTO thegardener.hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.', 'root', 'root', 'Views', 'View');
+mysql> INSERT INTO thegardener.hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.', 'root', 'root', 'Views', 'View');
 mysql> INSERT INTO thegardener.hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.01.', 'tools', 'Tools', 'Projects', 'Project');
 ```
 The tree can be very large and deep, it depends on your needs. Every thing is based on the id, for instance you can have : 
@@ -119,12 +118,30 @@ The tree can be very large and deep, it depends on your needs. Every thing is ba
   * .02.
      * .02.01.
 
+Then you associate the project to a node :
+
+```
+mysql> INSERT INTO project_hierarchyNode (projectId, hierarchyId) VALUES ('theGardener', '.01.');
+```
 
 ## Start 
 
-start the ba
+start the backend
 ```
+cd ~/theGardener
 sbt "~run -Dconfig.file=local-conf/application.local.conf"
 ```
 
+start the frontend
+```
+cd ~/theGardener/frontend
+ng serve
+```
+
 ## Use 
+
+Open [http://localhost:4200](http://localhost:4200)
+
+
+
+

@@ -17,23 +17,22 @@ We assume we are in the directory ~.
 
 ### Get sources and dependencies
 
+get sources :
 ```
 git clone git@github.com:KelkooGroup/theGardener.git  theGardener
 ```
-=> get sources
 
+get Scala dependencies and compile Scala sources :
 ```
 cd ~/theGardener
 sbt compile 
 ```
-=> get Scala dependencies and compile Scala sources
 
+get Angular dependencies 
 ```
 cd ~/theGardener/frontend
 npm install
 ```
-=> get Angular dependencies under `~/theGardener/frontend/node_modules`
-
 
 ### Init dababase
 
@@ -45,7 +44,7 @@ Create an empty directory to store project source _~/theGardener_git_data_
 
 ### Application.conf
 
-Add a local-config/application.local.conf :
+Add a local-config/application.local.conf  to be able to store data in the local directory and in the local database:
 ```
 include "application.conf"
 
@@ -58,8 +57,6 @@ projects.root.directory = "~/theGardener_git_data/"
 projects.synchronize.interval = 86400
 projects.synchronize.initial.delay = 10
 ```
-
-
 
 ## Start 
 

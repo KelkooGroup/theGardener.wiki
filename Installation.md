@@ -13,9 +13,26 @@
 
 ## Prepare 
 
-### Get sources
+We assume we are in the directory ~.
 
-`git clone git@github.com:KelkooGroup/theGardener.git  theGardener`
+### Get sources and dependencies
+
+```
+git clone git@github.com:KelkooGroup/theGardener.git  theGardener
+```
+=> get sources
+
+```
+cd ~/theGardener
+sbt compile 
+```
+=> get Scala dependencies and compile Scala sources
+
+```
+cd ~/theGardener/frontend
+npm install
+```
+=> get Angular dependencies under `~/theGardener/frontend/node_modules`
 
 
 ### Init dababase

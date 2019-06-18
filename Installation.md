@@ -97,6 +97,9 @@ Stop the backend by kill the _sbt_ process
 
 ## Configure theGardener
 
+**DISCLAIMER**: this procedure help configure the application theGardener to be able test this project. This procedure will be replaced by proper UI : the goal of the milestone [M3 Administration](https://github.com/KelkooGroup/theGardener/milestone/2) is to provide an easy way to configure the application.
+
+
 The application store sources of projects hosted on git repository, we will use theGardener itself as an example :
 ```
 mysql> INSERT INTO project (id, name, repositoryUrl, stableBranch, featuresRootPath) VALUES ('theGardener', 'theGardener', 'https://github.com/KelkooGroup/theGardener.git', 'master', 'test/features');
@@ -115,6 +118,7 @@ The tree can be very large and deep, it depends on your needs. Every thing is ba
      * .01.02.
   * .02.
      * .02.01.
+
 
 ## Start 
 

@@ -40,7 +40,7 @@ Create an empty directory to store project source _~/theGardener_git_data_
 
 ### Application.conf
 
-Add a local-config/application.local.conf to be able to store data in the local directory and in the local database:
+Add _~/theGardener/local-config/application.local.conf_ to be able to store data in the local directory and in the local database:
 ```
 include "application.conf"
 
@@ -62,6 +62,7 @@ Create a database on mysql called _thegardener_.
 
 Run the backend
 ```
+cd ~/theGardener
 sbt "~run -Dconfig.file=local-conf/application.local.conf"
 ```
 
@@ -91,6 +92,25 @@ mysql> show tables ;
 +-----------------------+
 10 rows in set (0.00 sec)
 ```
+
+Stop the backend by kill the _sbt_ process
+
+## Configure theGardener
+
+The application store sources of projects hosted on git repository, we will use theGardener itself as an example :
+```
+mysql> INSERT INTO project (id, name, repositoryUrl, stableBranch, featuresRootPath) VALUES ('theGardener', 'theGardener', 'https://github.com/KelkooGroup/theGardener.git', 'master', 'test/features');
+```
+you can add any project you want here.
+
+To access to those projects, you need to define a tree 
+```
+mysql>  INSERT INTO thegardener.hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.', 'root', 'root', 'Views', 'View');
+mysql> INSERT INTO thegardener.hierarchyNode (id, slugName, name, childrenLabel, childLabel) VALUES ('.01.', 'tools', 'Tools', 'Projects', 'Project');
+```
+The tree can be very large and deep, it depends on your needs. Every thing is based on the id : 
+* .
+* * .01.
 
 
 ## Start 

@@ -34,17 +34,13 @@ cd ~/theGardener/frontend
 npm install
 ```
 
-### Init dababase
-
-Create a database on mysql called _thegardener_.
-
 ### Data
 
 Create an empty directory to store project source _~/theGardener_git_data_
 
 ### Application.conf
 
-Add a local-config/application.local.conf  to be able to store data in the local directory and in the local database:
+Add a local-config/application.local.conf to be able to store data in the local directory and in the local database:
 ```
 include "application.conf"
 
@@ -58,7 +54,50 @@ projects.synchronize.interval = 86400
 projects.synchronize.initial.delay = 10
 ```
 
+### Init dababase
+
+Create a database on mysql called _thegardener_.
+
+#### Start the backend to apply database changes
+
+Run the backend
+```
+sbt "~run -Dconfig.file=local-conf/application.local.conf"
+```
+
+Access to the Swagger doc : 
+```
+http://localhost:9000/api/docs
+```
+
+This will create the tables in the database
+```
+mysql> use thegardener ;
+Database changed
+mysql> show tables ;
++-----------------------+
+| Tables_in_thegardener |
++-----------------------+
+| branch                |
+| feature               |
+| feature_tag           |
+| hierarchyNode         |
+| play_evolutions       |
+| project               |
+| project_hierarchyNode |
+| scenario              |
+| scenario_tag          |
+| tag                   |
++-----------------------+
+10 rows in set (0.00 sec)
+```
+
+
 ## Start 
 
+start the ba
+```
+sbt "~run -Dconfig.file=local-conf/application.local.conf"
+```
 
 ## Use 

@@ -164,10 +164,10 @@ We can define this user story with the following scenarios :
 ## The architecture
 [Details of the use cases covered by this architecture](https://github.com/KelkooGroup/theGardener/issues/1)
 
-![architecture](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_architecture.png?raw=true)
+![architecture](https://github.com/KelkooGroup/theGardener/blob/master/documentation/images/theGardener_architecture.png?raw=true)
 
 ## The entities
-![entities](https://github.com/KelkooGroup/theGardener/blob/master/doc/images/theGardener_entities.png?raw=true)
+![entities](https://github.com/KelkooGroup/theGardener/blob/master/documentation/images/theGardener_entities.png?raw=true)
 
 ------------------------------
 Note : The first milestone is still work in progress but we are not far from the end of the tunnel.

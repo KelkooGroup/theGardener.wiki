@@ -2,15 +2,15 @@
 
 ## The teaser
 
-[See BDD_TheGardener_in_a_nutshell.pdf](https://github.com/KelkooGroup/theGardener/blob/master/documentation/decks/BDD_TheGardener_in_a_nutshell.pdf)
+[See theGardener_in_a_nutshell.pdf](https://github.com/KelkooGroup/theGardener/raw/master/documentation/assets/decks/theGardener_in_a_nutshell.pdf)
 
 ## The features
 
-[See BDD_TheGardener_features.pdf](https://github.com/KelkooGroup/theGardener/blob/master/documentation/decks/BDD_TheGardener_features.pdf)
+[See theGardener_features.pdf](https://github.com/KelkooGroup/theGardener/raw/master/documentation/assets/decks/theGardener_features.pdf)
 
 ## The roots
 
-[See BDD_TheGardener_roots.pdf](https://github.com/KelkooGroup/theGardener/blob/master/documentation/decks/BDD_TheGardener_roots.pdf)
+[See theGardener_roots.pdf](https://github.com/KelkooGroup/theGardener/raw/master/documentation/assets/decks/theGardener_roots.pdf)
 
 ## The name
   
